@@ -1,0 +1,63 @@
+/* NAVBAR (shared) */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  z-index: 1000;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 3rem;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 10px rgba(255, 77, 109, 0.3);
+}
+
+.logo a {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+/* Nav links */
+.nav-center {
+  list-style: none;
+  display: flex; justify-content: center; align-items: center;
+  gap: 2rem; flex-grow: 1;
+}
+
+.nav-center a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.nav-center a:hover {
+  color: #ff6e85;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  background: #ff4d6d;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.subscribe-btn:hover {
+  background: #ff6e85;
+  box-shadow: 0 0 15px rgba(255, 77, 109, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar { padding: 1rem 1.5rem; }
+  .nav-center { gap: 1rem; }
+  .subscribe-btn { display: none; }
+}
